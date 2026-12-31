@@ -1,17 +1,17 @@
 {
- "gemessen": "2026-12-31T03:40:34.504Z",
+ "gemessen": "2026-12-31T11:33:50.435Z",
  "komponenten": [
   {
    "id": "website",
    "name": "Website stratkern.com",
    "zustand": "in Betrieb",
-   "antwortzeit_ms": 425
+   "antwortzeit_ms": 315
   },
   {
    "id": "oase",
    "name": "Oase: Anmeldung und Oberfläche",
    "zustand": "in Betrieb",
-   "antwortzeit_ms": 753
+   "antwortzeit_ms": 545
   },
   {
    "id": "kunden",
@@ -24,13 +24,13 @@
    "id": "automation",
    "name": "Wissens- und Automationsdienste",
    "zustand": "in Betrieb",
-   "antwortzeit_ms": 413
+   "antwortzeit_ms": 328
   },
   {
    "id": "datenbank",
    "name": "Datenbank und Anmeldedienst (Frankfurt)",
    "zustand": "in Betrieb",
-   "antwortzeit_ms": 890
+   "antwortzeit_ms": 828
   }
  ]
 }
